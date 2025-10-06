@@ -11,4 +11,6 @@
 <color name="ColorPrimaryDark">#018787</color>
     <color name="ColorAccent">#C875BA</color>
     <color name="Gray">#A39F9F</color>
+    <color name="blue">#033FF4</color>
+
 </resources>
